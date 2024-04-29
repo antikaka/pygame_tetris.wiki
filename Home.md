@@ -14,16 +14,17 @@ What works:
 
 -Pieces are colored (also randomized)
 
--Full line goes poof
+-Full line goes poof, points are calculated
+
+-Once the stacking pieces reach the red line, game over
 
 
-https://github.com/antikaka/pygame_tetris/assets/153006189/b394e26b-bc50-4397-bf32-830d7994c3aa
+https://github.com/antikaka/pygame_tetris/assets/153006189/5acfde83-f4c7-4ed9-bde4-246444cc1ecf
+
+
 
 Left to do:
 
--Points (once line goes poof, based on the amount of squares)
-
--Game over state (once the playfield_closed reaches the red end line)
 
 -Difficulty increasing (after every poof, increase the default speed)
 
